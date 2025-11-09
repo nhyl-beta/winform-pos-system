@@ -93,6 +93,7 @@
             Name = "RemoveDrink";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "RemoveDrink";
+            Load += RemoveDrink_Load;
             ResumeLayout(false);
             PerformLayout();
         }

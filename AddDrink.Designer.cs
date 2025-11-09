@@ -29,31 +29,32 @@
         /// </summary>
         private void InitializeComponent()
         {
-            addFoodResult = new Label();
-            button1 = new Button();
+            addDrinkResult = new Label();
+            addDrinkBtn = new Button();
             label3 = new Label();
             label2 = new Label();
-            textBox2 = new TextBox();
-            textBox1 = new TextBox();
+            productPrice = new TextBox();
+            productName = new TextBox();
             label1 = new Label();
             SuspendLayout();
             // 
-            // addFoodResult
+            // addDrinkResult
             // 
-            addFoodResult.Location = new Point(87, 174);
-            addFoodResult.Name = "addFoodResult";
-            addFoodResult.Size = new Size(290, 15);
-            addFoodResult.TabIndex = 20;
-            addFoodResult.TextAlign = ContentAlignment.MiddleCenter;
+            addDrinkResult.Location = new Point(87, 174);
+            addDrinkResult.Name = "addDrinkResult";
+            addDrinkResult.Size = new Size(290, 15);
+            addDrinkResult.TabIndex = 20;
+            addDrinkResult.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // button1
+            // addDrinkBtn
             // 
-            button1.Location = new Point(174, 240);
-            button1.Name = "button1";
-            button1.Size = new Size(104, 44);
-            button1.TabIndex = 19;
-            button1.Text = "Add Product";
-            button1.UseVisualStyleBackColor = true;
+            addDrinkBtn.Location = new Point(174, 240);
+            addDrinkBtn.Name = "addDrinkBtn";
+            addDrinkBtn.Size = new Size(104, 44);
+            addDrinkBtn.TabIndex = 19;
+            addDrinkBtn.Text = "Add Product";
+            addDrinkBtn.UseVisualStyleBackColor = true;
+            addDrinkBtn.Click += addDrinkBtn_Click;
             // 
             // label3
             // 
@@ -73,21 +74,21 @@
             label2.TabIndex = 18;
             label2.Text = "Product";
             // 
-            // textBox2
+            // productPrice
             // 
-            textBox2.Location = new Point(245, 148);
-            textBox2.Name = "textBox2";
-            textBox2.PlaceholderText = "Enter Price";
-            textBox2.Size = new Size(132, 23);
-            textBox2.TabIndex = 16;
+            productPrice.Location = new Point(245, 148);
+            productPrice.Name = "productPrice";
+            productPrice.PlaceholderText = "Enter Price";
+            productPrice.Size = new Size(132, 23);
+            productPrice.TabIndex = 16;
             // 
-            // textBox1
+            // productName
             // 
-            textBox1.Location = new Point(87, 148);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Enter Product Name";
-            textBox1.Size = new Size(132, 23);
-            textBox1.TabIndex = 15;
+            productName.Location = new Point(87, 148);
+            productName.Name = "productName";
+            productName.PlaceholderText = "Enter Product Name";
+            productName.Size = new Size(132, 23);
+            productName.TabIndex = 15;
             // 
             // label1
             // 
@@ -104,28 +105,29 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(464, 300);
-            Controls.Add(addFoodResult);
-            Controls.Add(button1);
+            Controls.Add(addDrinkResult);
+            Controls.Add(addDrinkBtn);
             Controls.Add(label3);
             Controls.Add(label2);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            Controls.Add(productPrice);
+            Controls.Add(productName);
             Controls.Add(label1);
             Name = "AddDrink";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "AddDrink";
+            Load += AddDrink_Load;
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Label addFoodResult;
-        private Button button1;
+        private Label addDrinkResult;
+        private Button addDrinkBtn;
         private Label label3;
         private Label label2;
-        private TextBox textBox2;
-        private TextBox textBox1;
+        private TextBox productPrice;
+        private TextBox productName;
         private Label label1;
     }
 }

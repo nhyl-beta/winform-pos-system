@@ -27,7 +27,15 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
         {
             removedFood = rmFood_tb.Text;
 
+            if (string.IsNullOrWhiteSpace(removedFood))
+            {
+                rmFoodResult.Text = "Please enter a food name to remove.";
+                return;
+            }
+
             
+
+
         }
     }
 }

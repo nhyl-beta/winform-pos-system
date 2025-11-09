@@ -17,5 +17,10 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
         {
             InitializeComponent();
         }
+
+        private void RemoveDrink_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

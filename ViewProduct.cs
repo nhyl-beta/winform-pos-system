@@ -15,22 +15,25 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
 {
     public partial class ViewProduct : Form
     {
+        public Hashtable foodTable;
         ICollection foodCollectionKey;
         ICollection foodCollectionValue;
-        public Hashtable foodTable;
 
-        
+        public Hashtable drinkTable;
+        ICollection drinkCollectionKey;
+        ICollection drinkCollectionValue;
+
        
 
-        AddDrink addDrink = new AddDrink();
-        RemoveDrink removeDrink = new RemoveDrink();
+        
 
 
         public ViewProduct()
         {
             InitializeComponent();
-            
             foodTable = new Hashtable();
+
+            drinkTable = new Hashtable();
 
            
 
@@ -41,7 +44,6 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
         private void addFoodBtn_Click(object sender, EventArgs e)
         {
             AddFood addFood = new AddFood(this);
-
             addFood.ShowDialog();
         }
 
@@ -53,7 +55,7 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
 
         private void addDrinksBtn_Click(object sender, EventArgs e)
         {
-            AddDrink addDrink = new AddDrink();
+            AddDrink addDrink = new AddDrink(this);
             addDrink.ShowDialog();
         }
 
@@ -67,6 +69,7 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
         private void ViewProduct_Load(object sender, EventArgs e)
         {
             FoodList();
+            DrinkList();
         }
 
         
@@ -75,23 +78,28 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
         {
             foodListView.Items.Clear();
 
-            foodCollectionKey  = foodTable.Keys;
-            foodCollectionValue = foodTable.Values;
-
-            foreach (string food in foodCollectionKey)
+            foreach (DictionaryEntry foodData in foodTable)
             {
+                string food = foodData.Key.ToString();
+                string price = foodData.Value.ToString();
 
-                foreach (string price in foodCollectionValue)
-                {
-                    foodListView.Items.Add(food + price);
-                    foodListView.Items.Add($"{food}: P{price}");
-
-                }
-
-
+                foodListView.Items.Add($"{food}: P{price}");
             }
-
-            
         }
+
+        public void DrinkList()
+        {
+            drinksListView.Items.Clear();
+
+            foreach (DictionaryEntry drinkData in drinkTable)
+            {
+                string drink = drinkData.Key.ToString();
+                string price = drinkData.Value.ToString();
+
+                drinksListView.Items.Add($"{drink}: P{price}");
+            }
+        }
+
+
     }
 }
