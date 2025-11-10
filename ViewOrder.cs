@@ -59,7 +59,7 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
                 drink = drinkData.Key.ToString();
                 drinkPrice = drinkData.Value.ToString();
 
-                drinksListView.Items.Add($"{drink}: P{drinkPrice}");
+                drinksListView.Items.Add($"{drink}: P{drinkPrice}"); //test
             }
         }
 
