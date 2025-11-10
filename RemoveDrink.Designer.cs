@@ -29,29 +29,30 @@
         /// </summary>
         private void InitializeComponent()
         {
-            rmFoodResult = new Label();
-            button1 = new Button();
+            rmDrinkResult = new Label();
+            removeProductBtn = new Button();
             label2 = new Label();
-            textBox1 = new TextBox();
+            removeDrink_tb = new TextBox();
             label1 = new Label();
             SuspendLayout();
             // 
-            // rmFoodResult
+            // rmDrinkResult
             // 
-            rmFoodResult.Location = new Point(92, 169);
-            rmFoodResult.Name = "rmFoodResult";
-            rmFoodResult.Size = new Size(274, 15);
-            rmFoodResult.TabIndex = 17;
-            rmFoodResult.TextAlign = ContentAlignment.MiddleCenter;
+            rmDrinkResult.Location = new Point(92, 169);
+            rmDrinkResult.Name = "rmDrinkResult";
+            rmDrinkResult.Size = new Size(274, 15);
+            rmDrinkResult.TabIndex = 17;
+            rmDrinkResult.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // button1
+            // removeProductBtn
             // 
-            button1.Location = new Point(179, 235);
-            button1.Name = "button1";
-            button1.Size = new Size(104, 44);
-            button1.TabIndex = 16;
-            button1.Text = "Remove Product";
-            button1.UseVisualStyleBackColor = true;
+            removeProductBtn.Location = new Point(179, 235);
+            removeProductBtn.Name = "removeProductBtn";
+            removeProductBtn.Size = new Size(104, 44);
+            removeProductBtn.TabIndex = 16;
+            removeProductBtn.Text = "Remove Product";
+            removeProductBtn.UseVisualStyleBackColor = true;
+            removeProductBtn.Click += removeProductBtn_Click;
             // 
             // label2
             // 
@@ -62,13 +63,13 @@
             label2.TabIndex = 15;
             label2.Text = "Product";
             // 
-            // textBox1
+            // removeDrink_tb
             // 
-            textBox1.Location = new Point(92, 143);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Enter Product Name";
-            textBox1.Size = new Size(274, 23);
-            textBox1.TabIndex = 14;
+            removeDrink_tb.Location = new Point(92, 143);
+            removeDrink_tb.Name = "removeDrink_tb";
+            removeDrink_tb.PlaceholderText = "Enter Product Name";
+            removeDrink_tb.Size = new Size(274, 23);
+            removeDrink_tb.TabIndex = 14;
             // 
             // label1
             // 
@@ -85,10 +86,10 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(464, 300);
-            Controls.Add(rmFoodResult);
-            Controls.Add(button1);
+            Controls.Add(rmDrinkResult);
+            Controls.Add(removeProductBtn);
             Controls.Add(label2);
-            Controls.Add(textBox1);
+            Controls.Add(removeDrink_tb);
             Controls.Add(label1);
             Name = "RemoveDrink";
             StartPosition = FormStartPosition.CenterScreen;
@@ -100,10 +101,10 @@
 
         #endregion
 
-        private Label rmFoodResult;
-        private Button button1;
+        private Label rmDrinkResult;
+        private Button removeProductBtn;
         private Label label2;
-        private TextBox textBox1;
+        private TextBox removeDrink_tb;
         private Label label1;
     }
 }

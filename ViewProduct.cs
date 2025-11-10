@@ -61,7 +61,7 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
 
         private void removeDrinksBtn_Click(object sender, EventArgs e)
         {
-            RemoveDrink removeDrink = new RemoveDrink();
+            RemoveDrink removeDrink = new RemoveDrink(this);
 
             removeDrink.ShowDialog();
         }

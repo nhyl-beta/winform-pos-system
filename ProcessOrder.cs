@@ -17,5 +17,12 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
         {
             InitializeComponent();
         }
+
+        private void ProcessOrder_Load(object sender, EventArgs e)
+        {
+
+        }
+
+
     }
 }

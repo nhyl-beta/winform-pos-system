@@ -36,11 +36,22 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
             drinkName = productName.Text;
             drinkPrice = productPrice.Text;
 
-            addDrinkResult.Text = "Test 1";
+            if (string.IsNullOrEmpty(drinkName) || string.IsNullOrEmpty(drinkPrice))
+            {
+                addDrinkResult.Text = "Please enter a food name/price before adding.";
+                return;
+            }
 
-            product.drinkTable.Add(drinkName, drinkPrice);
-
-            product.DrinkList();
+            if (product.foodTable.ContainsKey(drinkName))
+            {
+                addDrinkResult.Text = $"{drinkName} already exists in the food list.";
+            }
+            else
+            {
+                product.drinkTable.Add(drinkName, drinkPrice);
+                product.DrinkList();
+                addDrinkResult.Text = $"{drinkName} has been added with a price of {drinkPrice}.";
+            }
         }
     }
 }
