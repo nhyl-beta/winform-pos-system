@@ -40,12 +40,27 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
             foodName = productName.Text;
             foodPrice = price.Text;
 
-            addFoodResult.Text = "Test 1";
+            if (string.IsNullOrEmpty(foodName) || string.IsNullOrEmpty(foodPrice))
+            {
+                addFoodResult.Text = "Please enter a food name/price before adding.";
+                return;
+            }
 
-            product.foodTable.Add(foodName, foodPrice);
+            if (product.foodTable.ContainsKey(foodName))
+            {
+                addFoodResult.Text = $"{foodName} already exists in the food list.";
+            }
+            else
+            {
+                product.foodTable.Add(foodName, foodPrice);
+                product.FoodList();
+                addFoodResult.Text = $"{foodName} has been added with a price of {foodPrice}.";
+            }
 
-            product.FoodList();
-            
+
+
+
+
 
 
 

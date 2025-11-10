@@ -29,21 +29,22 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button1 = new Button();
+            removeFoodBtn = new Button();
             label2 = new Label();
             rmFood_tb = new TextBox();
             label1 = new Label();
             rmFoodResult = new Label();
             SuspendLayout();
             // 
-            // button1
+            // removeFoodBtn
             // 
-            button1.Location = new Point(174, 240);
-            button1.Name = "button1";
-            button1.Size = new Size(104, 44);
-            button1.TabIndex = 11;
-            button1.Text = "Remove Product";
-            button1.UseVisualStyleBackColor = true;
+            removeFoodBtn.Location = new Point(174, 240);
+            removeFoodBtn.Name = "removeFoodBtn";
+            removeFoodBtn.Size = new Size(104, 44);
+            removeFoodBtn.TabIndex = 11;
+            removeFoodBtn.Text = "Remove Product";
+            removeFoodBtn.UseVisualStyleBackColor = true;
+            removeFoodBtn.Click += removeFoodBtn_Click;
             // 
             // label2
             // 
@@ -86,7 +87,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(464, 300);
             Controls.Add(rmFoodResult);
-            Controls.Add(button1);
+            Controls.Add(removeFoodBtn);
             Controls.Add(label2);
             Controls.Add(rmFood_tb);
             Controls.Add(label1);
@@ -100,7 +101,7 @@
 
         #endregion
 
-        private Button button1;
+        private Button removeFoodBtn;
         private Label label2;
         private TextBox rmFood_tb;
         private Label label1;
