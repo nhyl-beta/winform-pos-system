@@ -31,8 +31,8 @@
         {
             label1 = new Label();
             processOrder_tb = new TextBox();
-            addBtn = new Button();
-            rmBtn = new Button();
+            addOrderBtn = new Button();
+            rmOrderBtn = new Button();
             processOrderListView = new ListView();
             label2 = new Label();
             label3 = new Label();
@@ -60,23 +60,25 @@
             processOrder_tb.Size = new Size(324, 23);
             processOrder_tb.TabIndex = 4;
             // 
-            // addBtn
+            // addOrderBtn
             // 
-            addBtn.Location = new Point(240, 100);
-            addBtn.Name = "addBtn";
-            addBtn.Size = new Size(75, 23);
-            addBtn.TabIndex = 5;
-            addBtn.Text = "Add";
-            addBtn.UseVisualStyleBackColor = true;
+            addOrderBtn.Location = new Point(240, 100);
+            addOrderBtn.Name = "addOrderBtn";
+            addOrderBtn.Size = new Size(75, 23);
+            addOrderBtn.TabIndex = 5;
+            addOrderBtn.Text = "Add";
+            addOrderBtn.UseVisualStyleBackColor = true;
+            addOrderBtn.Click += addOrderBtn_Click;
             // 
-            // rmBtn
+            // rmOrderBtn
             // 
-            rmBtn.Location = new Point(321, 100);
-            rmBtn.Name = "rmBtn";
-            rmBtn.Size = new Size(75, 23);
-            rmBtn.TabIndex = 5;
-            rmBtn.Text = "Remove";
-            rmBtn.UseVisualStyleBackColor = true;
+            rmOrderBtn.Location = new Point(321, 100);
+            rmOrderBtn.Name = "rmOrderBtn";
+            rmOrderBtn.Size = new Size(75, 23);
+            rmOrderBtn.TabIndex = 5;
+            rmOrderBtn.Text = "Remove";
+            rmOrderBtn.UseVisualStyleBackColor = true;
+            rmOrderBtn.Click += rmOrderBtn_Click;
             // 
             // processOrderListView
             // 
@@ -113,6 +115,7 @@
             payment_tb.Name = "payment_tb";
             payment_tb.Size = new Size(144, 23);
             payment_tb.TabIndex = 8;
+            payment_tb.KeyPress += payment_tb_KeyPress;
             // 
             // payBtn
             // 
@@ -122,6 +125,7 @@
             payBtn.TabIndex = 5;
             payBtn.Text = "Pay";
             payBtn.UseVisualStyleBackColor = true;
+            payBtn.Click += payBtn_Click;
             // 
             // label4
             // 
@@ -162,9 +166,9 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(processOrderListView);
-            Controls.Add(rmBtn);
+            Controls.Add(rmOrderBtn);
             Controls.Add(payBtn);
-            Controls.Add(addBtn);
+            Controls.Add(addOrderBtn);
             Controls.Add(processOrder_tb);
             Controls.Add(label1);
             Name = "ProcessOrder";
@@ -179,8 +183,8 @@
 
         private Label label1;
         private TextBox processOrder_tb;
-        private Button addBtn;
-        private Button rmBtn;
+        private Button addOrderBtn;
+        private Button rmOrderBtn;
         private ListView processOrderListView;
         private Label label2;
         private Label label3;

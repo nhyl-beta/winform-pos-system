@@ -38,16 +38,12 @@ namespace _06PTASK01_Gervasio_NhylCyrus_BSIT503
 
         private void orderBtn_Click(object sender, EventArgs e)
         {
-
-
             if (processOrder == null)
             {
-                processOrder = new ProcessOrder(); // initialize if not passed
+                processOrder = new ProcessOrder(viewProduct, this); // pass required arguments
             }
 
             processOrder.ShowDialog();
-
-
         }
 
         private void DisplayDrinkOrder()
